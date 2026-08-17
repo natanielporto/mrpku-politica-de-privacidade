@@ -14,4 +14,7 @@ Podemos atualizar a nossa Política de Privacidade de tempos a tempos. Recomenda
 4. Contacto
 Se tiver alguma dúvida ou sugestão sobre a nossa Política de Privacidade, não hesite em contactar-nos através do e-mail: meuapppku@gmail.com
 
+5. Importante
+As pessoas que desenvolveram o app não são Nutricionistas. As receitas e a calculadora dão valores aproximados do que se espera de um alimento. Para ter certeza absoluta se pode ou não ingerir qualquer alimento fale primeiro com um profissional qualificado e que acompanha a pessoa com PKU.
+
 Esta política é válida a partir de 12/07/2026.
